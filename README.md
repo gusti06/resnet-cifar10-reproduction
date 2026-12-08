@@ -63,7 +63,7 @@ Error akhir dilaporkan setelah pelatihan selesai; nilai yang dicantumkan bukan e
 
 | Model | Paper error | Our error | Our accuracy | Capaian % |
 |---|---:|---:|---:|---:|
-| ResNet-20 | 8,75% | TBD | TBD | TBD |
+| ResNet-20 | 8,75% | 8,31% | 91,69% | 100,48% |
 
 ## Eksperimen tambahan
 
