@@ -77,7 +77,13 @@ docs/_build/
 target/
 
 # Jupyter Notebook
-.ipynb_checkpoints
+.ipynb_checkpoints/
+
+# CIFAR-10 data and training outputs
+data/
+*.pt
+*.pth
+checkpoints/
 
 # IPython
 profile_default/
