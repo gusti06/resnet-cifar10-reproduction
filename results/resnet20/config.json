@@ -1,0 +1,17 @@
+{
+  "MODE": "penuh",
+  "DEPTH": 20,
+  "PLAIN": false,
+  "AUGMENT": true,
+  "SEED": 42,
+  "BATCH_SIZE": 128,
+  "LR": 0.1,
+  "MOMENTUM": 0.9,
+  "WEIGHT_DECAY": 0.0001,
+  "MILESTONES": [
+    32000,
+    48000
+  ],
+  "TOTAL_ITERS": 64000,
+  "USE_AMP": true
+}
